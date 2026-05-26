@@ -15,7 +15,7 @@ const PRODUCTS_DATA = [
       "Position": "Essieu Avant ou Arrière",
       "Inclus": "Témoins d'usure et accessoires"
     },
-    image: "/assets/plaquettes.png"
+    image: "assets/plaquettes.png"
   },
   {
     id: 2,
@@ -30,7 +30,7 @@ const PRODUCTS_DATA = [
       "Capacité": "Haute efficacité coalescente",
       "Compatibilité": "Moteurs D11, D13, DTI11, DTI13"
     },
-    image: "/assets/filtre_carburant.png"
+    image: "assets/filtre_carburant.png"
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ const PRODUCTS_DATA = [
       "Matériau": "Média filtrant ignifugé",
       "Compatibilité": "MAN TGX, Mercedes Actros Euro 6"
     },
-    image: "/assets/filtre_air.png"
+    image: "assets/filtre_air.png"
   },
   {
     id: 4,
@@ -60,7 +60,7 @@ const PRODUCTS_DATA = [
       "Capacité": "225 Ah / CCA 1150A",
       "Technologie": "Grille PowerFrame renforcée"
     },
-    image: "/assets/batterie.png"
+    image: "assets/batterie.png"
   },
   {
     id: 5,
@@ -75,7 +75,7 @@ const PRODUCTS_DATA = [
       "Type": "Pneumatique amorti",
       "Compatibilité": "Renault Trucks T/K/C-Range, Volvo FH4"
     },
-    image: "/assets/amortisseur.png"
+    image: "assets/amortisseur.png"
   },
   {
     id: 6,
@@ -90,7 +90,7 @@ const PRODUCTS_DATA = [
       "Fonctions": "Feu de croisement, route, clignotant",
       "Homologation": "ECE Europe"
     },
-    image: "/assets/projecteur.png"
+    image: "assets/projecteur.png"
   },
   {
     id: 7,
